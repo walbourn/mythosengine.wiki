@@ -6,7 +6,7 @@ When the company was shut down in 1998, the MythOS library was released as open 
 
 # Development Tools
 
-The MythOS libraries were initially developed with Watcom C++ targeting the DOS/4GW DOS extender, but then transitioned to Windows 95 and Microsoft Visual C++ 4, 5, and 6. The 1.8 version used DirectX 6.1.
+The MythOS libraries were initially developed with Watcom C++ targeting the DOS/4GW DOS extender, but then transitioned to Windows 95 and Microsoft Visual C++ 4, 5, and 6. The 1.8 version of the library used DirectX 6.1.
 
 # Components
 
