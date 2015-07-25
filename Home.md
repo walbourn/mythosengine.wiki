@@ -1,11 +1,4 @@
-                                 /\    /\
-                                /  \  /  \
-                               /    \/    \
-                              /  /\    /\  \
-                             /  /  \  /  Y T H O S
-                            /  /    \/    \  \
-                           /  /            \  \
-                          /__/              \__\
+![MythOS](https://github.com/walbourn/mythosengine/wiki/images/mythos.bmp)
  
 The "MythOS collection" is a set of C++ game libraries developed in the mid-1990s at Charybdis Enterprises, a now defunct independent game developer in Austin, TX. The libraries were used to build the game engines for Interactive Magic's _iM1A2 Abrams_ and _iPanzer '44_, and Atari's _Ares Rising_.
 
@@ -35,4 +28,8 @@ The MythOS libraries were initially developed with Watcom C++ targeting the DOS/
 * **VanGogh** - 2D graphics system
 * **XFile** - File system
 
+# Authors
+The MythOS library was primarily developed by Dan Higdon, Tim Little, and Chuck Walbourn. You can consider this GitHub repro to be our _Go Set a Watchman_, a release of something we did as novices back in the day.
 
+![Dan](https://raw.githubusercontent.com/wiki/walbourn/mythosengine/images/cr-hdan.gif) 
+![Tim](https://raw.githubusercontent.com/wiki/walbourn/mythosengine/images/cr-tim.gif) ![Chuck](https://raw.githubusercontent.com/wiki/walbourn/mythosengine/images/cr-chuck.gif)
