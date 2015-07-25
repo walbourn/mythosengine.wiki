@@ -1,0 +1,1 @@
+Copyright (c) 1994-1999 by Dan Higdon, Tim Little, and Chuck Walbourn
