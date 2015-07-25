@@ -29,7 +29,7 @@ The MythOS libraries were initially developed with Watcom C++ targeting the DOS/
 * **XFile** - File system
 
 # Authors
-The MythOS library was primarily developed by Dan Higdon, Tim Little, and Chuck Walbourn. You can consider this GitHub repro to be our _Go Set a Watchman_, a release of something we did as novices back in the day.
+The MythOS libraries were developed by Dan Higdon, Tim Little, and Chuck Walbourn. You can consider this GitHub repro to be our _Go Set a Watchman_, a release of something we did as novices back in the day.
 
 ![Dan](https://raw.githubusercontent.com/wiki/walbourn/mythosengine/images/cr-hdan.gif) 
 ![Tim](https://raw.githubusercontent.com/wiki/walbourn/mythosengine/images/cr-tim.gif) ![Chuck](https://raw.githubusercontent.com/wiki/walbourn/mythosengine/images/cr-chuck.gif)
