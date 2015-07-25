@@ -22,11 +22,12 @@ The MythOS libraries were initially developed with Watcom C++ targeting the DOS/
 * **Chronos** - Timer services
 * **Escher** - 3D graphics system
 * **Felix** - Fixed-point support
-* **GameFrame** - Application framework and example
 * **Gutenberg** - Font and string support
 * **Ivory** - Memory-management
 * **Max** - Event-system
 * **Newton** - Physics system
+* **SimGine** - Simulator application framework
+* **Spielberg** - Animation player
 * **System**
 * **Turner** - Network system
 * **Util**
