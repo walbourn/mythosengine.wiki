@@ -14,3 +14,22 @@ When the company was shut down in 1998, the MythOS library was released as open 
 # Development Tools
 
 The MythOS libraries were initially developed with Watcom C++ targeting the DOS/4GW DOS extender, but then transitioned to Windows 95 and Microsoft Visual C++ 4.
+
+# Components
+
+* **Bach** - Sound library
+* **Bozo** - Task switcher
+* **Chronos** - Timer services
+* **Escher** - 3D graphics system
+* **Felix** - Fixed-point support
+* **GameFrame** - Application framework and example
+* **Gutenberg** - Font and string support
+* **Ivory** - Memory-management
+* **Max** - Event-system
+* **Newton** - Physics system
+* **System**
+* **Turner** - Network system
+* **Util**
+* **VanGogh** - 2D graphics system
+* **XFile** - File system
+
