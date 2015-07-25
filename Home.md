@@ -13,19 +13,20 @@ When the company was shut down in 1998, the MythOS library was released as open 
 
 # Development Tools
 
-The MythOS libraries were initially developed with Watcom C++ targeting the DOS/4GW DOS extender, but then transitioned to Windows 95 and Microsoft Visual C++ 4.
+The MythOS libraries were initially developed with Watcom C++ targeting the DOS/4GW DOS extender, but then transitioned to Windows 95 and Microsoft Visual C++ 4, 5, and 6. The 1.8 version used DirectX 6.1.
 
 # Components
 
 * **Bach** - Sound library
-* **Bozo** - Task switcher
+* **Bozo** - Task switcher (Fiber-like implementation for DOS, defuct for Windows)
 * **Chronos** - Timer services
 * **Escher** - 3D graphics system
 * **Felix** - Fixed-point support
 * **Gutenberg** - Font and string support
 * **Ivory** - Memory-management
-* **Max** - Event-system
+* **Max** - Event and input system
 * **Newton** - Physics system
+* **Pane** - Windowing library
 * **SimGine** - Simulator application framework
 * **Spielberg** - Animation player
 * **System**
@@ -33,4 +34,5 @@ The MythOS libraries were initially developed with Watcom C++ targeting the DOS/
 * **Util**
 * **VanGogh** - 2D graphics system
 * **XFile** - File system
+
 
