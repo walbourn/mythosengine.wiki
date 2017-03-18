@@ -34,6 +34,8 @@ The MythOS libraries were initially developed with Watcom C++ targeting the DOS/
 * set the environment variable ``MYTH95ROOT``
 * Run ``build.bat``
 
+For example
+
     set MYTH95ROOT=d:\CHARYBDS\MythOS95
     cd MythOS95\Source
     build
