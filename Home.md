@@ -28,6 +28,18 @@ The MythOS libraries were initially developed with Watcom C++ targeting the DOS/
 * **VanGogh** - 2D graphics system
 * **XFile** - File system
 
+# Build Instructions
+
+* Open a "VS2013 x86 Native Tools Command Prompt"
+* set the environment variable ``MYTH95ROOT``
+* Run ``build.bat``
+
+    set MYTH95ROOT=d:\CHARYBDS\MythOS95
+    cd MythOS95\Source
+    build
+
+To do a clean rebuild, ``del /s *.obj``
+
 # Authors
 The MythOS libraries were developed by Dan Higdon, Tim Little, and Chuck Walbourn. You can consider this GitHub repro to be our _Go Set a Watchman_, a release of something we did as novices back in the day.
 
