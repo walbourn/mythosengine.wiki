@@ -1,4 +1,4 @@
-![MythOS](https://github.com/walbourn/mythosengine/wiki/images/mythos.bmp)
+![MythOS](https://raw.githubusercontent.com/wiki/walbourn/mythosengine/images/mythos.bmp)
  
 The "MythOS collection" is a set of C++ game libraries developed in the mid-1990s at Charybdis Enterprises, a now defunct independent game developer in Austin, TX. The libraries were used to build the game engines for Interactive Magic's _iM1A2 Abrams_ and _iPanzer '44_, and Atari's _Ares Rising_.
 
